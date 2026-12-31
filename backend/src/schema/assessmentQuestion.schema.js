@@ -10,6 +10,7 @@ const assessmentQuestionSchema = new mongoose.Schema(
         },
 
         // The question text that will be presented to the student.
+        //using trim to remove any leading or trailing whitespace from the question text.
         question: {
             type: String,
             required: [true, 'Question is required.'],
