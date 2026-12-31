@@ -12,6 +12,7 @@ const aiMessageSchema = new mongoose.Schema(
         },
 
         
+        //Content is String Only
         content: {
             type: String,
             required: true,
