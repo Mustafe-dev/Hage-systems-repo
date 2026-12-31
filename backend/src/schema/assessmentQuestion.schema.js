@@ -9,6 +9,7 @@ const assessmentQuestionSchema = new mongoose.Schema(
             required: true,
         },
 
+        // The question text that will be presented to the student.
         question: {
             type: String,
             required: [true, 'Question is required.'],
