@@ -3,6 +3,7 @@ import mongoose from 'mongoose';
 
 const aiRecommendationSchema = new mongoose.Schema(
     {
+         // Aqoonsiga ardayga loo sameynayo talo-bixinta AI-ga.
         student: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'User',
