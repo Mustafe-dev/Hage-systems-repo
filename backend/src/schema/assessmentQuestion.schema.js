@@ -4,6 +4,7 @@ const assessmentQuestionSchema = new mongoose.Schema(
     {
         assessment: {
             type: mongoose.Schema.Types.ObjectId,
+            //reference to assesment Model
             ref: 'Assessment',
             required: true,
         },
