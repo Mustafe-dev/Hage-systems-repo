@@ -106,6 +106,7 @@ const aiRecommendationSchema = new mongoose.Schema(
             },
 
             //Riasec Scores for the Student
+            //This is most important for the AI Recommendation System to understand the Student's Personality and Career Interests
             riasecScores: {
                 REALISTIC: { type: Number, default: 0 },
                 INVESTIGATIVE: { type: Number, default: 0 },
