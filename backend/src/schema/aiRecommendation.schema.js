@@ -46,6 +46,7 @@ const aiRecommendationSchema = new mongoose.Schema(
                 },
 
                  // Jaamacadaha bixiya kulliyaddan.
+                 //Is Related From Faculty Model to University Model
                 offeringFaculties: [
                     {
                         type: mongoose.Schema.Types.ObjectId,
