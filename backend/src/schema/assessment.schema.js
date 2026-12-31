@@ -23,6 +23,7 @@ const assessmentSchema = new mongoose.Schema(
             default: 'Student assessment',
         },
 
+            // URL-friendly identifier oo lagu aqoonsado qiimaynta
         slug: {
             type: String,
             required: true,
