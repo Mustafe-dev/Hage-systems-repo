@@ -141,3 +141,6 @@ const AIRecommendation = mongoose.model(
 );
 
 export default AIRecommendation;
+
+
+//Risec if you need to known Mor about Riasec Scores Come To Group To get decomention
