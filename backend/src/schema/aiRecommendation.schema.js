@@ -10,7 +10,8 @@ const aiRecommendationSchema = new mongoose.Schema(
             required: [true, 'Student is required.'],
             index: true,
         },
-
+        
+// Aqoonsiga natiijada qiimaynta ardayga ee talo-bixinta lagu saleeyay.
         assessmentResult: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'AssessmentResult',
