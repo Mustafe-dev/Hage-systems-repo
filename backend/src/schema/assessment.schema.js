@@ -65,6 +65,7 @@ assessmentSchema.pre('validate', async function generateAssessmentSlug() {
     }
 });
 
+// Abuurista Assessment Model-ka si xogta qiimaynta loogu kaydiyo MongoDB.
 const Assessment = mongoose.model('Assessment', assessmentSchema);
 
 export default Assessment;
