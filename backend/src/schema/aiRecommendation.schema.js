@@ -28,6 +28,7 @@ const aiRecommendationSchema = new mongoose.Schema(
                     required: true,
                 },
 
+                 // Boqolleyda muujinaysa heerka ay kulliyaddu ugu habboon tahay ardayga.
                 matchPercentage: {
                     type: Number,
                     min: 0,
