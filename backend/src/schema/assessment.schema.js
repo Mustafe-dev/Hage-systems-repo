@@ -35,6 +35,7 @@ const assessmentSchema = new mongoose.Schema(
 
             // Xaaladda daabacaadda qiimaynta.
                   // DRAFT: Qiimayntu weli waa qabyo, lama daabicin.
+                     // PUBLISHED: Qiimaynta waa la daabacay.
         publicationStatus: {
             type: String,
             enum: ['DRAFT', 'PUBLISHED'],
