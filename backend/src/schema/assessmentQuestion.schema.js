@@ -18,6 +18,8 @@ const assessmentQuestionSchema = new mongoose.Schema(
             maxlength: 1000,
         },
 
+
+        //Make Optional
         description: {
             type: String,
             trim: true,
