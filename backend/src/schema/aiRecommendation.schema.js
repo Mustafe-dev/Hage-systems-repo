@@ -105,6 +105,7 @@ const aiRecommendationSchema = new mongoose.Schema(
                 default: [],
             },
 
+            //Riasec Scores for the Student
             riasecScores: {
                 REALISTIC: { type: Number, default: 0 },
                 INVESTIGATIVE: { type: Number, default: 0 },
