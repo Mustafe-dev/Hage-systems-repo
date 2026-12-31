@@ -1,5 +1,4 @@
-
-
+ //This Used for Ai Recommendation Schema or Response
 import mongoose from 'mongoose';
 
 const aiRecommendationSchema = new mongoose.Schema(
