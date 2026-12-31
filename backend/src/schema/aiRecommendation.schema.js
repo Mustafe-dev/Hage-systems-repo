@@ -144,6 +144,8 @@ const AIRecommendation = mongoose.model(
 );
 
 //Globalazation of the Model to use in other files
+
+
 export default AIRecommendation;
 
 
