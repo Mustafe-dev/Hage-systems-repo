@@ -70,3 +70,4 @@ export default AIConversation;
 
 
 //BARAARjin Yar
+// Schema-kan waxaa loo isticmaalaa kaydinta iyo maaraynta wada sheekaysiga dhex mara isticmaalaha iyo AI Assistant-ka. Waxa uu kaydiyaa cinwaanka wada sheekaysiga, aqoonsiga isticmaalaha, fariimaha la is dhaafsaday,
