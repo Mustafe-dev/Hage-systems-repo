@@ -57,7 +57,7 @@ const assessmentSchema = new mongoose.Schema(
 );
 
 
-
+// Middleware-kan wuxuu si otomaatig ah u abuuraa slug gaar ah
 assessmentSchema.pre('validate', async function generateAssessmentSlug() {
     if (this.isNew || this.isModified('title') || !this.slug) {
         this.slug = await uniqueSlugFor(this.constructor, this.title, this._id);
