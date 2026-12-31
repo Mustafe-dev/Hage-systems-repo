@@ -116,6 +116,7 @@ const aiRecommendationSchema = new mongoose.Schema(
             },
         },
 
+        // Magaca AI Model-ka loo isticmaalay soo saarista talo-bixinta.
         model: {
             type: String,
             trim: true,
