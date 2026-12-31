@@ -10,7 +10,7 @@ const aiRecommendationSchema = new mongoose.Schema(
             required: [true, 'Student is required.'],
             index: true,
         },
-        
+
 // Aqoonsiga natiijada qiimaynta ardayga ee talo-bixinta lagu saleeyay.
         assessmentResult: {
             type: mongoose.Schema.Types.ObjectId,
@@ -18,6 +18,7 @@ const aiRecommendationSchema = new mongoose.Schema(
             default: null,
         },
 
+        // Liiska kulliyadaha AI-gu ku taliyay iyo faahfaahinta sababta uu u doortay.
         recommendedFaculties: [
             {
                 faculty: {
