@@ -22,7 +22,7 @@ const aiMessageSchema = new mongoose.Schema(
         _id: true,
     }
 );
-
+//kan waxaa Lagu Kaydinayaa Wadahadalka Dhexmara Userka iyo Ai-ga.
 const aiConversationSchema = new mongoose.Schema(
     {
         user: {
