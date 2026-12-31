@@ -43,6 +43,7 @@ const assessmentSchema = new mongoose.Schema(
         },
 
         // Xaaladda helitaanka qiimaynta ee ardayda.
+           // CLOSED: Ardaydu ma geli karaan qiimaynta.
         accessStatus: {
             type: String,
             enum: ['CLOSED', 'OPEN'],
