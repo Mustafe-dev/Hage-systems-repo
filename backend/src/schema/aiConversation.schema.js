@@ -66,6 +66,7 @@ const AIConversation = mongoose.model(
     aiConversationSchema
 );
 
+//Necessary For Exporting the Model
 export default AIConversation;
 
 
