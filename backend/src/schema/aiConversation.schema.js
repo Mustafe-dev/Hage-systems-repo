@@ -4,6 +4,7 @@ import mongoose from 'mongoose';
 //Kan waxaan u istcimaali doonaa schema-kan si aan u kaydino wada sheekaysiga AI ee isticmaalaha. Schema-kan wuxuu ka kooban yahay fariimaha wada sheekaysiga, doorka fariinta (isticmaalaha ama kaaliyaha), iyo macluumaadka kale ee muhiimka ah sida cinwaanka wada sheekaysiga iyo waqtiga fariintii ugu dambeysay.   
 const aiMessageSchema = new mongoose.Schema(
     {
+        //Notice Role is Assistant 
         role: {
             type: String,
             enum: ['user', 'assistant'],
