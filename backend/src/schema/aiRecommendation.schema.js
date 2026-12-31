@@ -45,6 +45,7 @@ const aiRecommendationSchema = new mongoose.Schema(
                     maxlength: 2000,
                 },
 
+                 // Jaamacadaha bixiya kulliyaddan.
                 offeringFaculties: [
                     {
                         type: mongoose.Schema.Types.ObjectId,
