@@ -33,6 +33,7 @@ const assessmentSchema = new mongoose.Schema(
             lowercase: true,
         },
 
+            // Xaaladda daabacaadda qiimaynta.
         publicationStatus: {
             type: String,
             enum: ['DRAFT', 'PUBLISHED'],
