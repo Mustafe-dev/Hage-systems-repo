@@ -131,6 +131,7 @@ const aiRecommendationSchema = new mongoose.Schema(
         },
     },
     {
+        //This Little Code Used For Auto Generate Created At and Updated At Fields
         timestamps: true,
     }
 );
