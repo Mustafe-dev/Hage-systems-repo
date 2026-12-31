@@ -21,6 +21,7 @@ const aiRecommendationSchema = new mongoose.Schema(
         // Liiska kulliyadaha AI-gu ku taliyay iyo faahfaahinta sababta uu u doortay.
         recommendedFaculties: [
             {
+                   // Aqoonsiga kulliyadda lagu taliyay.
                 faculty: {
                     type: mongoose.Schema.Types.ObjectId,
                     ref: 'Faculty',
