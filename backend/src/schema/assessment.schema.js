@@ -2,7 +2,7 @@ import mongoose from 'mongoose';
 import { uniqueSlugFor } from '../utils/slug.js';
 
 
-
+// Schema-kan waxaa loo isticmaalaa maaraynta qiimaynta ardayda (Student Assessment),
 const assessmentSchema = new mongoose.Schema(
     {
         key: {
