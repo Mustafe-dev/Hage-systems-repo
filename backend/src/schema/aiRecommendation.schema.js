@@ -123,6 +123,7 @@ const aiRecommendationSchema = new mongoose.Schema(
             default: null,
         },
 
+          // Xaaladda talo-bixinta AI-ga.
         status: {
             type: String,
             enum: ['GENERATED', 'VIEWED', 'ACCEPTED', 'REJECTED'],
