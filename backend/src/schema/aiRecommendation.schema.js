@@ -1,3 +1,5 @@
+
+
 import mongoose from 'mongoose';
 
 const aiRecommendationSchema = new mongoose.Schema(
