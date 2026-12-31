@@ -36,6 +36,8 @@ const aiRecommendationSchema = new mongoose.Schema(
                     default: null,
                 },
 
+                   // Sababta AI-gu u soo jeediyay kulliyaddan.
+
                 reason: {
                     type: String,
                     trim: true,
