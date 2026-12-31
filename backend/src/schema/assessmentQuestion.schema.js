@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-
+//This Model is used to manage the assessment questions for the Student Assessment.
 const assessmentQuestionSchema = new mongoose.Schema(
     {
         assessment: {
