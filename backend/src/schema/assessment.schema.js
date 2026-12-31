@@ -42,6 +42,7 @@ const assessmentSchema = new mongoose.Schema(
             default: 'DRAFT',
         },
 
+        // Xaaladda helitaanka qiimaynta ee ardayda.
         accessStatus: {
             type: String,
             enum: ['CLOSED', 'OPEN'],
