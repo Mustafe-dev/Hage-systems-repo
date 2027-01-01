@@ -111,10 +111,11 @@ assessmentQuestionSchema.index({ category: 1, status: 1 });
 assessmentQuestionSchema.index({ assessment: 1, status: 1, order: 1 });
 assessmentQuestionSchema.index({ question: 1 }, { unique: true });
 
-//Creat
+//Creating the Model for the AssessmentQuestion schema using mongoose.model() method. The model is named 'AssessmentQuestion' and is based on the assessmentQuestionSchema defined above. This model will be used to interact with the 'AssessmentQuestion' collection in the MongoDB database, allowing for CRUD operations and queries related to assessment questions.
 const AssessmentQuestion = mongoose.model(
     'AssessmentQuestion',
     assessmentQuestionSchema
 );
 
+//exporting the assesment Model Question for use in other parts of the application. This allows other modules to import and utilize the AssessmentQuestion model to perform database operations related to assessment questions.
 export default AssessmentQuestion;
