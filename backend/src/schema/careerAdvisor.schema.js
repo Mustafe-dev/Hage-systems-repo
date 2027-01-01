@@ -69,6 +69,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             default: null,
         },
 
+        //Languages spoken by the career advisor. Defaults to ['English'] if not specified.
         languages: {
             type: [String],
             default: ['English'],
