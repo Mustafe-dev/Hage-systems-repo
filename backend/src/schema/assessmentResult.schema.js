@@ -221,6 +221,7 @@ const assessmentResultSchema = new mongoose.Schema(
 
 assessmentResultSchema.index({ student: 1, createdAt: -1 });
 
+//create a model for the assessment result schema
 const AssessmentResult = mongoose.model(
     'AssessmentResult',
     assessmentResultSchema
