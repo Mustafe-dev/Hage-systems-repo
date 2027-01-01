@@ -101,6 +101,7 @@ const reportSchema = new mongoose.Schema(
             },
         ],
 
+        //The generationStatus field indicates the current status of the report generation process.
         generationStatus: {
             type: String,
             enum: ['PENDING', 'PROCESSING', 'COMPLETED', 'FAILED'],
