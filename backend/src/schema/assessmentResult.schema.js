@@ -31,6 +31,7 @@ const scoreDetailSchema = new mongoose.Schema(
     { _id: false }
 );
 
+// Schema-kan wuxuu isku ururiyaa faahfaahinta dhibcaha qaybaha kala duwan,
 const scoreDetailsSchema = new mongoose.Schema(
     Object.fromEntries([
         'REALISTIC', 'INVESTIGATIVE', 'ARTISTIC', 'SOCIAL', 'ENTERPRISING', 'CONVENTIONAL',
