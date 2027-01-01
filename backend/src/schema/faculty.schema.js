@@ -40,6 +40,7 @@ const facultySchema = new mongoose.Schema(
             trim: true,
         },
 
+        //status for the faculty, which can be 'ACTIVE', 'INACTIVE', 'SUSPENDED', or 'DELETED'. The default status is set to 'ACTIVE'.
         status: {
             type: String,
             enum: ['ACTIVE', 'INACTIVE', 'SUSPENDED', 'DELETED'],
