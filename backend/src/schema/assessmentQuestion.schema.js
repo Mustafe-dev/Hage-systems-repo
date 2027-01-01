@@ -111,6 +111,7 @@ assessmentQuestionSchema.index({ category: 1, status: 1 });
 assessmentQuestionSchema.index({ assessment: 1, status: 1, order: 1 });
 assessmentQuestionSchema.index({ question: 1 }, { unique: true });
 
+//Creat
 const AssessmentQuestion = mongoose.model(
     'AssessmentQuestion',
     assessmentQuestionSchema
