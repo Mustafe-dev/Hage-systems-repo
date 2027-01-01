@@ -2,6 +2,7 @@ import mongoose from 'mongoose';
 
 // Schema-kan waxaa loo isticmaalaa kaydinta natiijooyinka qiimaynta ardayga.
 // Waxa uu kaydiyaa jawaabaha, dhibcaha qaybaha kala duwan,
+// falanqaynta AI-ga iyo talooyinka waxbarasho ee ardayga.
 
 const scoreEvidenceSchema = new mongoose.Schema(
     {
