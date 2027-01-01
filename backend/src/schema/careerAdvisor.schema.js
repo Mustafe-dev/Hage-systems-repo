@@ -75,6 +75,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             default: ['English'],
         },
 
+        //autoamtic reference to the user who created this career advisor entry.
         createdBy: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'User',
