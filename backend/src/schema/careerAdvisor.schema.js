@@ -1,4 +1,5 @@
 import mongoose from 'mongoose';
+//initializing New Schema object
 
 const careerAdvisorSchema = new mongoose.Schema(
     {
