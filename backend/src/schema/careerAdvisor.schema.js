@@ -21,6 +21,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             lowercase: true,
         },
 
+          // This field is optional and defaults to null.
         phone: {
             type: String,
             trim: true,
