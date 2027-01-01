@@ -11,6 +11,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             maxlength: 150,
         },
 
+        //checking if email is already exists in the database
         email: {
             type: String,
             required: [true, 'Email address is required.'],
