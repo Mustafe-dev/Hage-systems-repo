@@ -2,6 +2,8 @@ import mongoose from 'mongoose';
 //This schema defines the structure and constraints for faculty documents in the database. It includes fields such as name, slug, description, department reference, image, status, and createdBy. The schema enforces unique constraints on faculty names and slugs within the same department to prevent duplicates. Additionally, it includes timestamps for tracking creation and update times.
 const facultySchema = new mongoose.Schema(
     {
+
+        //This Section are Columns That Rqyuired The Faculty Particulars
         name: {
             type: String,
             required: [true, 'Faculty name is required.'],
