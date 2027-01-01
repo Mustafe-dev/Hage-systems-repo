@@ -27,7 +27,6 @@ router.post('/', createCareerPath);
 router.get('/', getAllCareerPaths);
 // 3. Get Career Path By ID.
 router.get('/:careerPathId', getCareerPathById);
-
 // 4. Update Career Path
 router.patch('/:careerPathId', updateCareerPath);
 
