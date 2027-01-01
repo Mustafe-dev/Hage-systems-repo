@@ -25,7 +25,7 @@ router.post('/', createCareerAdvisor);
 
 router.get('/', getAllCareerAdvisors);
 
-// Get career advisor by ID
+// Get career advisor by ID.
 router.get('/:advisorId', getCareerAdvisorById);
 
 // Update career advisor
