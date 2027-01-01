@@ -21,7 +21,8 @@ router.use(adminAuthMiddleware);
 // Create career advisor
 router.post('/', createCareerAdvisor);
 
-// Get all career advisors
+// Get all career  advisors.
+
 router.get('/', getAllCareerAdvisors);
 
 // Get career advisor by ID
