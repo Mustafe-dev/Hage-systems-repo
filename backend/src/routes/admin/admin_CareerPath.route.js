@@ -33,7 +33,7 @@ router.patch('/:careerPathId', updateCareerPath);
 // 5. Deactivate Career Path.
 router.patch('/:careerPathId/deactivate', deactivateCareerPath);
 
-// 6. Delete Career Path
+// 6. Delete Career Path.
 router.delete('/:careerPathId', deleteCareerPath);
 
 // 7. Suspend Career Path
