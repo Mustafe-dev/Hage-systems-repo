@@ -3,6 +3,7 @@ import mongoose from 'mongoose';
 
 const careerAdvisorSchema = new mongoose.Schema(
     {
+        //required
         fullName: {
             type: String,
             required: [true, 'Career advisor name is required.'],
