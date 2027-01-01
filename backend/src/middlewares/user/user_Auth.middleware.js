@@ -55,6 +55,7 @@ const authMiddleware = async (req, res, next) => {
         }
 
         // 5. CHECK ACCOUNT STATUS
+        // the account status is checked to ensure that the user account is active before allowing access to protected routes
         if (user.status !== 'ACTIVE') {
             return res.status(403).json({
                 isSuccess: false,
