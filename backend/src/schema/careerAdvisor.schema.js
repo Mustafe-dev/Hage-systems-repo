@@ -109,4 +109,5 @@ const CareerAdvisor = mongoose.model(
     careerAdvisorSchema
 );
 
+//exporting the model for using elsewhere in the application
 export default CareerAdvisor;
