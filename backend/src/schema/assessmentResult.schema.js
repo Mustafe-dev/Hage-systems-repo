@@ -8,6 +8,7 @@ import mongoose from 'mongoose';
 // Schema-kan wuxuu kaydiyaa caddaymaha (Evidence) lagu saleeyay dhibcaha qiimaynta.
 const scoreEvidenceSchema = new mongoose.Schema(
     {
+        //answer identfyier
         answerId: { type: String, required: true },
         quote: { type: String, required: true, trim: true, maxlength: 1000 },
     },
