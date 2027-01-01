@@ -68,7 +68,7 @@ const questionSnapshotSchema = new mongoose.Schema(
     },
     { _id: false }
 );
-
+// Schema-ga ugu weyn ee kaydiya dhammaan natiijada qiimaynta ardayga.
 const assessmentResultSchema = new mongoose.Schema(
     {
         assessment: {
