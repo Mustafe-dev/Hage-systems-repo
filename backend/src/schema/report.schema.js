@@ -68,6 +68,7 @@ const reportSchema = new mongoose.Schema(
             default: 0,
         },
 
+        //Storage Provide is MONGODB_GRIDFS.
         storageProvider: {
             type: String,
             enum: ['MONGODB_GRIDFS'],
