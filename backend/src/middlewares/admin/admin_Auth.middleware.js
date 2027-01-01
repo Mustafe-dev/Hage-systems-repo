@@ -7,6 +7,7 @@ import User from '../../schema/user.schema.js';
 const adminAuthMiddleware = async (req, res, next) => {
     try {
         // 1. GET ADMIN TOKEN FROM COOKIE
+        //the token is expected to be stored in a cookie named 'hageAdminToken'.
         const token = req.cookies?.hageAdminToken;
 
         if (!token) {
