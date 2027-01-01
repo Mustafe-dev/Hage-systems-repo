@@ -72,7 +72,8 @@ const adminAuthMiddleware = async (req, res, next) => {
             });
         }
 
-        // 7. ATTACH ADMIN INFORMATION TO REQUEST
+        // 7. ATTACH ADMIN INFORMATION TO REQUEST OBJECT
+        // the admin's ID and role are attached to the request object for use in subsequent middleware or controllers
         req.user = {
             id: admin._id.toString(),
             role: admin.role,
