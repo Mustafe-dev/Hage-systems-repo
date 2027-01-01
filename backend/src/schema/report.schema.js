@@ -1,6 +1,7 @@
 
 import mongoose from 'mongoose';
 
+//This schema defines the structure and constraints for report documents in the database. It includes fields such as title, description, reportType, generatedBy, includedModules, appliedFilters, fileName, fileFormat, mimeType, fileSize, storageProvider, storageFileId, recordCount, moduleRecordCounts, generationStatus, errorMessage, and generatedAt. The schema enforces constraints on field types and values to ensure data integrity. Additionally, it includes timestamps for tracking creation and update times.
 const reportSchema = new mongoose.Schema(
     {
         title: {
