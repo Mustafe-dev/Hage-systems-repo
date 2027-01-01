@@ -1,6 +1,8 @@
 import mongoose from 'mongoose';
 //initializing New Schema object
 
+// This schema is used to store and manage career advisors' information,
+
 const careerAdvisorSchema = new mongoose.Schema(
     {
         //required
