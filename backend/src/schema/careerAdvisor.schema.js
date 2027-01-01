@@ -29,6 +29,7 @@ const careerAdvisorSchema = new mongoose.Schema(
         },
 
            // URL or path of the career advisor's profile image.
+             // Defaults to null if no profile image is provided.
         profileImage: {
             type: String,
             trim: true,
