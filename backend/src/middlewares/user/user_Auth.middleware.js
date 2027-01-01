@@ -100,7 +100,7 @@ const authMiddleware = async (req, res, next) => {
 
         return res.status(500).json({
             isSuccess: false,
-            message: 'Oops! Something went wrong during authentication.',
+            message: 'Oops! Something went wrong during authentications.',
         });
     }
 };

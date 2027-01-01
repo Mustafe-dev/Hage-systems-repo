@@ -15,6 +15,7 @@ import adminAuthMiddleware from '../../middlewares/admin/admin_Auth.middleware.j
 const router = express.Router();
 
 // All routes require ADMIN authentication
+
 router.use(adminAuthMiddleware);
 
 // Create career advisor
