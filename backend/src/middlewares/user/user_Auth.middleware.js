@@ -7,6 +7,7 @@ import User from '../../schema/user.schema.js';
 const authMiddleware = async (req, res, next) => {
     try {
         // 1. GET USER TOKEN FROM COOKIE
+        // the token is expected to be stored in a cookie named 'hageToken'.
         const token = req.cookies?.hageToken;
 
         if (!token) {
