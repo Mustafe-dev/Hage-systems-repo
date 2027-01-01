@@ -46,6 +46,8 @@ const careerAdvisorSchema = new mongoose.Schema(
             },
         },
 
+           // List of academic degrees, certifications, or professional qualifications
+        // held by the career advisor.
         qualifications: {
             type: [String],
             default: [],
