@@ -26,6 +26,7 @@ const departmentSchema = new mongoose.Schema(
             maxlength: [2000, 'Department description cannot exceed 2000 characters.'],
         },
 
+        // University reference is a required field that establishes a relationship between the department and the university it belongs to. It uses the ObjectId type to reference the University model, ensuring that each department is associated with a specific university.
         university: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'University',
