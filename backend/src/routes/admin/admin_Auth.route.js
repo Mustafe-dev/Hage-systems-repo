@@ -16,9 +16,7 @@ import adminAuthMiddleware from '../../middlewares/admin/admin_Auth.middleware.j
 const router = Router();
 
 
-// ==========================================
 // PUBLIC ADMIN AUTHENTICATION ROUTES
-// ==========================================
 
 // 1. ADMIN LOGIN
 router.post('/login', adminLogin);
