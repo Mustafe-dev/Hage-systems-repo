@@ -55,6 +55,7 @@ const questionOptionSnapshotSchema = new mongoose.Schema(
 
 const questionSnapshotSchema = new mongoose.Schema(
     {
+         // Aqoonsiga su'aasha asalka ah ee AssessmentQuestion.
         question: { type: mongoose.Schema.Types.ObjectId, ref: 'AssessmentQuestion', required: true },
         prompt: { type: String, required: true },
         description: { type: String, default: null },
