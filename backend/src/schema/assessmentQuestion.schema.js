@@ -58,6 +58,7 @@ const assessmentQuestionSchema = new mongoose.Schema(
             default: 'SINGLE_CHOICE',
         },
 
+        //options also added
         options: [
             {
                 label: {
