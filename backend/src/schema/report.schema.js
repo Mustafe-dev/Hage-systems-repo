@@ -12,6 +12,7 @@ const reportSchema = new mongoose.Schema(
             maxlength: [160, 'Report title cannot exceed 160 characters.'],
         },
 
+        //The description field is optional and has a maximum length of 1000 characters. It defaults to an empty string if not provided.
         description: {
             type: String,
             trim: true,
