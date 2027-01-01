@@ -33,6 +33,7 @@ const authMiddleware = async (req, res, next) => {
         }
 
         // 3. FIND USER ACCOUNT
+        // the user is fetched from the database using the ID from the decoded token
         const user = await User.findById(decoded.id).select(
             '_id role status isEmailVerified'
         );
