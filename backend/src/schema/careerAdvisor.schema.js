@@ -103,6 +103,7 @@ careerAdvisorSchema.index({ status: 1 });
 
 careerAdvisorSchema.index({ specialization: 1 });
 
+//cearting a model for the career advisor schema
 const CareerAdvisor = mongoose.model(
     'CareerAdvisor',
     careerAdvisorSchema
