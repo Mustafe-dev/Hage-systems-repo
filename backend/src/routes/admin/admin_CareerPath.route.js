@@ -39,7 +39,7 @@ router.delete('/:careerPathId', deleteCareerPath);
 // 7. Suspend Career Path.
 router.patch('/:careerPathId/suspend', suspendCareerPath);
 
-// 8.  Suspend Career Path
+// 8.  Suspend Career Path.
 router.patch('/:careerPathId/activate', activateCareerPath);
 
 export default router;
