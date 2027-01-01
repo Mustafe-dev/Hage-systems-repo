@@ -14,11 +14,11 @@ import adminAuthMiddleware from '../../middlewares/admin/admin_Auth.middleware.j
 const router = Router();
 
 
-// ==========================================
-// ADMIN USER MANAGEMENT ROUTES
-// ==========================================
 
-// PROTECT ALL ADMIN USER MANAGEMENT ROUTES
+// ADMIN USER MANAGEMENT ROUTES.
+
+
+// PROTECT ALL ADMIN USER MANAGEMENT ROUTES.
 router.use(adminAuthMiddleware);
 
 

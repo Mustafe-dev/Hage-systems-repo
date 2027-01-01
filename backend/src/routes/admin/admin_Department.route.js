@@ -25,9 +25,9 @@ const router = Router();
 // PROTECT ALL ROUTES
 router.use(adminAuthMiddleware);
 
-// ==========================================
+
 // 1. CREATE DEPARTMENT
-// ==========================================
+
 router.post('/', createDepartment);
 
 // ==========================================
