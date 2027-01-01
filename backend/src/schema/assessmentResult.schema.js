@@ -16,6 +16,8 @@ const scoreEvidenceSchema = new mongoose.Schema(
     { _id: false }
 );
 
+
+
 const scoreDetailSchema = new mongoose.Schema(
     {
         score: { type: Number, required: true, min: 0, max: 100 },
