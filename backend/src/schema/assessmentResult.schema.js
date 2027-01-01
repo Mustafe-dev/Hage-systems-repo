@@ -50,6 +50,7 @@ const questionOptionSnapshotSchema = new mongoose.Schema(
 );
 
 // Schema-kan wuxuu kaydiyaa nuqulka xogta su'aalaha qiimaynta
+// sidii ay ahaayeen markii ardaygu bilaabay qiimaynta.
 
 const questionSnapshotSchema = new mongoose.Schema(
     {
