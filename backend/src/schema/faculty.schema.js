@@ -70,6 +70,7 @@ facultySchema.index(
     { unique: true }
 );
 
+// creating Modal for the faculty schema
 const Faculty = mongoose.model('Faculty', facultySchema);
 
 export default Faculty;
