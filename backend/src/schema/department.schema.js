@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-
+//This is Used For creating a schema for the department model in the database. It defines the structure and constraints for department documents, including fields like name, slug, description, university reference, image, status, and createdBy. The schema also includes timestamps for tracking creation and update times. Additionally, it enforces unique constraints on department names and slugs within the same university to prevent duplicates.
 const departmentSchema = new mongoose.Schema(
     {
         name: {
