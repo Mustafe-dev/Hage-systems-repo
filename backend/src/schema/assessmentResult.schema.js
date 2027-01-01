@@ -17,7 +17,7 @@ const scoreEvidenceSchema = new mongoose.Schema(
 );
 
 
-
+// Schema-kan wuxuu kaydiyaa faahfaahinta dhibcaha qayb kasta oo qiimaynta ah,
 const scoreDetailSchema = new mongoose.Schema(
     {
         score: { type: Number, required: true, min: 0, max: 100 },
