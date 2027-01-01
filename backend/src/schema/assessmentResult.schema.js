@@ -21,6 +21,7 @@ const scoreEvidenceSchema = new mongoose.Schema(
 const scoreDetailSchema = new mongoose.Schema(
     {
          // Dhibcaha la siiyay qaybta qiimaynta, inta u dhexaysa 0 ilaa 100.
+         
         score: { type: Number, required: true, min: 0, max: 100 },
         explanation: { type: String, required: true, trim: true, maxlength: 1000 },
         confidence: { type: String, enum: ['LOW', 'MEDIUM', 'HIGH'], required: true },
