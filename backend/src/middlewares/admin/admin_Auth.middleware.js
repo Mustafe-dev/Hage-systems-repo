@@ -3,6 +3,7 @@ import mongoose from 'mongoose';
 import User from '../../schema/user.schema.js';
 
 // ADMIN AUTHENTICATION MIDDLEWARE
+// this middlewar checks if the user is authenticated as an admin before allowing access to admin  routes.
 const adminAuthMiddleware = async (req, res, next) => {
     try {
         // 1. GET ADMIN TOKEN FROM COOKIE
