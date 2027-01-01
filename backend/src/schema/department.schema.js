@@ -10,6 +10,7 @@ const departmentSchema = new mongoose.Schema(
             maxlength: [150, 'Department name cannot exceed 150 characters.'],
         },
 
+        //This slug is a unique identifier for the department, typically used in URLs. It is required, trimmed, and converted to lowercase to ensure consistency.
         slug: {
             type: String,
             required: [true, 'Department slug is required.'],
