@@ -18,6 +18,7 @@ const authMiddleware = async (req, res, next) => {
         }
 
         // 2. VERIFY JWT TOKEN
+        // the token is verified using the secret key stored in the environment variable JWT_SECRET
         const decoded = jwt.verify(token, process.env.JWT_SECRET);
 
         if (
