@@ -20,9 +20,7 @@ router.use(adminAuthMiddleware);
 
 
 // CAREER PATH MANAGEMENT ROUTES
-
-
-// 1. Create Career Path
+// 1. Create Career Path.
 router.post('/', createCareerPath);
 
 // 2. Get All Career Paths
