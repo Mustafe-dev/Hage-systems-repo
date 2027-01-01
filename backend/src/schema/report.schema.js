@@ -37,6 +37,8 @@ const reportSchema = new mongoose.Schema(
             default: [],
         },
 
+
+        //Filters applied to the report generation process. This field is of mixed type, allowing for flexibility in the structure of the filters.
         appliedFilters: {
             type: mongoose.Schema.Types.Mixed,
             default: {},
