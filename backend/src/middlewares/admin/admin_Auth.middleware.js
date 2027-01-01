@@ -33,6 +33,7 @@ const adminAuthMiddleware = async (req, res, next) => {
         }
 
         // 3. FIND THE ACCOUNT ASSOCIATED WITH THE TOKEN
+        // the user is fetched from the database using the ID from the decoded token
         const admin = await User.findById(decoded.id).select(
             '_id role status isEmailVerified'
         );
