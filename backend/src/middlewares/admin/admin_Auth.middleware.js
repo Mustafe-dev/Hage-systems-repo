@@ -63,7 +63,8 @@ const adminAuthMiddleware = async (req, res, next) => {
             });
         }
 
-        // 6. CHECK EMAIL VERIFICATION
+       
+        // 6. ChECK EMAIL VERIFICATION
         if (!admin.isEmailVerified) {
             return res.status(403).json({
                 isSuccess: false,
