@@ -31,6 +31,7 @@ router.get('/', getAllUsers);
 router.get('/:userId', getUserById);
 
 // 3. UPDATE USER
+// update user route from the admin user controller.
 router.patch('/:userId', updateUser);
 
 // 4. SUSPEND USER
