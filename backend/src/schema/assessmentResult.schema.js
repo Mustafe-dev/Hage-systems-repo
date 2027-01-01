@@ -1,5 +1,7 @@
 import mongoose from 'mongoose';
 
+// Schema-kan waxaa loo isticmaalaa kaydinta natiijooyinka qiimaynta ardayga.
+
 const scoreEvidenceSchema = new mongoose.Schema(
     {
         answerId: { type: String, required: true },
