@@ -128,6 +128,7 @@ reportSchema.index({ generatedBy: 1, createdAt: -1 });
 reportSchema.index({ reportType: 1, createdAt: -1 });
 reportSchema.index({ generationStatus: 1, createdAt: -1 });
 
+//Creating Modal for the report schema
 const Report = mongoose.model('Report', reportSchema);
 
 export default Report;
