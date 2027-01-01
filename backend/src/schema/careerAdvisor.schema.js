@@ -82,6 +82,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             required: true,
         },
 
+        //status active or inactive
         status: {
             type: String,
             enum: ['ACTIVE', 'INACTIVE', 'SUSPENDED'],
