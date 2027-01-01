@@ -50,6 +50,8 @@ const assessmentQuestionSchema = new mongoose.Schema(
             },
         },
 
+        //Theres enum Here fro selecting difference
+
         questionType: {
             type: String,
             enum: ['SINGLE_CHOICE', 'MULTIPLE_CHOICE', 'TEXT'],
