@@ -33,6 +33,7 @@ const facultySchema = new mongoose.Schema(
             index: true,
         },
 
+        //Image is Default Null and Trimmed
         image: {
             type: String,
             default: null,
