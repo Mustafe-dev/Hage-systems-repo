@@ -38,7 +38,8 @@ router.patch('/:userId', updateUser);
 // suspend user route from the admin user controller.
 router.patch('/:userId/suspend', suspendUser);
 
-// 5. ACTIVATE USER
+// 5. ACTIVATE USER.
+// activate user route from the admin user controller.
 router.patch('/:userId/activate', activateUser);
 
 // 6. DELETE USER (SOFT DELETE)
