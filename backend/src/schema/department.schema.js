@@ -71,3 +71,6 @@ departmentSchema.index(
 const Department = mongoose.model('Department', departmentSchema);
 
 export default Department;
+
+
+//This schema defines the structure and constraints for department documents in the database. It includes fields such as name, slug, description, university reference, image, status, and createdBy. The schema enforces unique constraints on department names and slugs within the same university to prevent duplicates. Additionally, it includes timestamps for tracking creation and update times.
