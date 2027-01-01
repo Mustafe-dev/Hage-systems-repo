@@ -73,5 +73,7 @@ facultySchema.index(
 // creating Modal for the faculty schema
 const Faculty = mongoose.model('Faculty', facultySchema);
 
+
+//Exporting the model for using elsewhere in the application
 export default Faculty;
 
