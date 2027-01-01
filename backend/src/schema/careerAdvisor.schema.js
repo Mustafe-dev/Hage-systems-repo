@@ -53,6 +53,8 @@ const careerAdvisorSchema = new mongoose.Schema(
             default: [],
         },
 
+            // Total number of years of professional experience.
+        // Must be zero or greater and defaults to zero.
         experienceYears: {
             type: Number,
             min: 0,
