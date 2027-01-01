@@ -43,6 +43,7 @@ router.patch('/:userId/suspend', suspendUser);
 router.patch('/:userId/activate', activateUser);
 
 // 6. DELETE USER (SOFT DELETE)
+// delete user route from the admin user controller.
 router.delete('/:userId', deleteUser);
 
 
