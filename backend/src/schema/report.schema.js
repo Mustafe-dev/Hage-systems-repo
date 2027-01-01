@@ -50,6 +50,7 @@ const reportSchema = new mongoose.Schema(
             default: null,
         },
 
+        //File  fromat is XLSX and default is XLSX
         fileFormat: {
             type: String,
             enum: ['XLSX'],
