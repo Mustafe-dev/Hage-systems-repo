@@ -50,5 +50,5 @@ router.delete('/:userId', deleteUser);
 // ==========================================
 // EXPORT ROUTER
 // ==========================================
-
+// export the router to be used in other parts of the application.
 export default router;
