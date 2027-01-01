@@ -3,6 +3,7 @@ import mongoose from 'mongoose';
 import User from '../../schema/user.schema.js';
 
 // USER AUTHENTICATION MIDDLEWARE
+// this middleware checks if the user is authenticated before allowing access to protected routes.
 const authMiddleware = async (req, res, next) => {
     try {
         // 1. GET USER TOKEN FROM COOKIE
