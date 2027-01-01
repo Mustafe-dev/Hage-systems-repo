@@ -4,6 +4,7 @@ import mongoose from 'mongoose';
 //This schema defines the structure and constraints for report documents in the database. It includes fields such as title, description, reportType, generatedBy, includedModules, appliedFilters, fileName, fileFormat, mimeType, fileSize, storageProvider, storageFileId, recordCount, moduleRecordCounts, generationStatus, errorMessage, and generatedAt. The schema enforces constraints on field types and values to ensure data integrity. Additionally, it includes timestamps for tracking creation and update times.
 const reportSchema = new mongoose.Schema(
     {
+        //There are several fields in the report schema, each with specific constraints and default values. The title field is required and has a maximum length of 160 characters. The description field is optional and has a maximum length of 1000 characters. The reportType field is required and can only have one of three values: 'FULL_SYSTEM', 'MODULE', or 'CUSTOM'. The generatedBy field is required and references the User model. The includedModules field is an array of strings that defaults to an empty array. The appliedFilters field is a mixed type that defaults to an empty object. The fileName, fileFormat, mimeType, fileSize, storageProvider, storageFileId, recordCount, moduleRecordCounts, generationStatus, errorMessage, and generatedAt fields have various constraints and default values as well.
         title: {
             type: String,
             required: [true, 'Report title is required.'],
