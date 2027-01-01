@@ -10,6 +10,7 @@ const scoreEvidenceSchema = new mongoose.Schema(
     {
         //answer identfyier
         answerId: { type: String, required: true },
+          // Qoraalka ama qaybta jawaabta ee loo adeegsaday caddaynta dhibcaha.
         quote: { type: String, required: true, trim: true, maxlength: 1000 },
     },
     { _id: false }
