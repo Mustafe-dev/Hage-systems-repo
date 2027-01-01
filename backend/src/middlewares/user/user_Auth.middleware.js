@@ -46,6 +46,7 @@ const authMiddleware = async (req, res, next) => {
         }
 
         // 4. CHECK THE TOKEN AND DATABASE ROLES
+        // the role from the decoded token and the role from the database are compared to ensure they match and that the user is indeed a regular user
         if (decoded.role !== 'USER' || user.role !== 'USER') {
             return res.status(403).json({
                 isSuccess: false,
