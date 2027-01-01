@@ -18,6 +18,7 @@ const departmentSchema = new mongoose.Schema(
             lowercase: true,
         },
 
+        //description ofthr Department
         description: {
             type: String,
             required: [true, 'Department description is required.'],
