@@ -1,15 +1,27 @@
 import mongoose from 'mongoose';
 
+// Schema-kan waxaa loo isticmaalaa kaydinta natiijooyinka qiimaynta ardayga.
+// Waxa uu kaydiyaa jawaabaha, dhibcaha qaybaha kala duwan,
+// falanqaynta AI-ga iyo talooyinka waxbarasho ee ardayga.
+
+
+// Schema-kan wuxuu kaydiyaa caddaymaha (Evidence) lagu saleeyay dhibcaha qiimaynta.
 const scoreEvidenceSchema = new mongoose.Schema(
     {
+        //answer identfyier
         answerId: { type: String, required: true },
+          // Qoraalka ama qaybta jawaabta ee loo adeegsaday caddaynta dhibcaha.
         quote: { type: String, required: true, trim: true, maxlength: 1000 },
     },
     { _id: false }
 );
 
+
+// Schema-kan wuxuu kaydiyaa faahfaahinta dhibcaha qayb kasta oo qiimaynta ah,
 const scoreDetailSchema = new mongoose.Schema(
     {
+         // Dhibcaha la siiyay qaybta qiimaynta, inta u dhexaysa 0 ilaa 100.
+         
         score: { type: Number, required: true, min: 0, max: 100 },
         explanation: { type: String, required: true, trim: true, maxlength: 1000 },
         confidence: { type: String, enum: ['LOW', 'MEDIUM', 'HIGH'], required: true },
@@ -18,6 +30,7 @@ const scoreDetailSchema = new mongoose.Schema(
     },
     { _id: false }
 );
+
 
 const scoreDetailsSchema = new mongoose.Schema(
     Object.fromEntries([
@@ -36,8 +49,13 @@ const questionOptionSnapshotSchema = new mongoose.Schema(
     { _id: false }
 );
 
+// Schema-kan wuxuu kaydiyaa nuqulka xogta su'aalaha qiimaynta
+// sidii ay ahaayeen markii ardaygu bilaabay qiimaynta.
+// mustaqbalka wax ka beddelo su'aalaha asalka ah.
+
 const questionSnapshotSchema = new mongoose.Schema(
     {
+         // Aqoonsiga su'aasha asalka ah ee AssessmentQuestion.
         question: { type: mongoose.Schema.Types.ObjectId, ref: 'AssessmentQuestion', required: true },
         prompt: { type: String, required: true },
         description: { type: String, default: null },
@@ -50,7 +68,7 @@ const questionSnapshotSchema = new mongoose.Schema(
     },
     { _id: false }
 );
-
+// Schema-ga ugu weyn ee kaydiya dhammaan natiijada qiimaynta ardayga.
 const assessmentResultSchema = new mongoose.Schema(
     {
         assessment: {
@@ -203,9 +221,12 @@ const assessmentResultSchema = new mongoose.Schema(
 
 assessmentResultSchema.index({ student: 1, createdAt: -1 });
 
+//create a model for the assessment result schema
 const AssessmentResult = mongoose.model(
     'AssessmentResult',
     assessmentResultSchema
 );
 
+
+// exporting model
 export default AssessmentResult;

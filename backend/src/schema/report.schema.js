@@ -1,8 +1,10 @@
 
 import mongoose from 'mongoose';
 
+//This schema defines the structure and constraints for report documents in the database. It includes fields such as title, description, reportType, generatedBy, includedModules, appliedFilters, fileName, fileFormat, mimeType, fileSize, storageProvider, storageFileId, recordCount, moduleRecordCounts, generationStatus, errorMessage, and generatedAt. The schema enforces constraints on field types and values to ensure data integrity. Additionally, it includes timestamps for tracking creation and update times.
 const reportSchema = new mongoose.Schema(
     {
+        //There are several fields in the report schema, each with specific constraints and default values. The title field is required and has a maximum length of 160 characters. The description field is optional and has a maximum length of 1000 characters. The reportType field is required and can only have one of three values: 'FULL_SYSTEM', 'MODULE', or 'CUSTOM'. The generatedBy field is required and references the User model. The includedModules field is an array of strings that defaults to an empty array. The appliedFilters field is a mixed type that defaults to an empty object. The fileName, fileFormat, mimeType, fileSize, storageProvider, storageFileId, recordCount, moduleRecordCounts, generationStatus, errorMessage, and generatedAt fields have various constraints and default values as well.
         title: {
             type: String,
             required: [true, 'Report title is required.'],
@@ -10,6 +12,7 @@ const reportSchema = new mongoose.Schema(
             maxlength: [160, 'Report title cannot exceed 160 characters.'],
         },
 
+        //The description field is optional and has a maximum length of 1000 characters. It defaults to an empty string if not provided.
         description: {
             type: String,
             trim: true,
@@ -34,6 +37,8 @@ const reportSchema = new mongoose.Schema(
             default: [],
         },
 
+
+        //Filters applied to the report generation process. This field is of mixed type, allowing for flexibility in the structure of the filters.
         appliedFilters: {
             type: mongoose.Schema.Types.Mixed,
             default: {},
@@ -45,6 +50,7 @@ const reportSchema = new mongoose.Schema(
             default: null,
         },
 
+        //File  fromat is XLSX and default is XLSX
         fileFormat: {
             type: String,
             enum: ['XLSX'],
@@ -62,6 +68,7 @@ const reportSchema = new mongoose.Schema(
             default: 0,
         },
 
+        //Storage Provide is MONGODB_GRIDFS.
         storageProvider: {
             type: String,
             enum: ['MONGODB_GRIDFS'],
@@ -94,6 +101,7 @@ const reportSchema = new mongoose.Schema(
             },
         ],
 
+        //The generationStatus field indicates the current status of the report generation process.
         generationStatus: {
             type: String,
             enum: ['PENDING', 'PROCESSING', 'COMPLETED', 'FAILED'],
@@ -120,6 +128,8 @@ reportSchema.index({ generatedBy: 1, createdAt: -1 });
 reportSchema.index({ reportType: 1, createdAt: -1 });
 reportSchema.index({ generationStatus: 1, createdAt: -1 });
 
+//Creating Modal for the report schema
 const Report = mongoose.model('Report', reportSchema);
 
+// finalaizing the export of the Report model.
 export default Report;

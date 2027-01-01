@@ -1,13 +1,16 @@
 import mongoose from 'mongoose';
-
+//This Model is used to manage the assessment questions for the Student Assessment.
 const assessmentQuestionSchema = new mongoose.Schema(
     {
         assessment: {
             type: mongoose.Schema.Types.ObjectId,
+            //reference to assesment Model
             ref: 'Assessment',
             required: true,
         },
 
+        // The question text that will be presented to the student.
+        //using trim to remove any leading or trailing whitespace from the question text.
         question: {
             type: String,
             required: [true, 'Question is required.'],
@@ -15,6 +18,8 @@ const assessmentQuestionSchema = new mongoose.Schema(
             maxlength: 1000,
         },
 
+
+        //Make Optional
         description: {
             type: String,
             trim: true,
@@ -45,12 +50,15 @@ const assessmentQuestionSchema = new mongoose.Schema(
             },
         },
 
+        //Theres enum Here fro selecting difference
+
         questionType: {
             type: String,
             enum: ['SINGLE_CHOICE', 'MULTIPLE_CHOICE', 'TEXT'],
             default: 'SINGLE_CHOICE',
         },
 
+        //options also added
         options: [
             {
                 label: {
@@ -103,9 +111,11 @@ assessmentQuestionSchema.index({ category: 1, status: 1 });
 assessmentQuestionSchema.index({ assessment: 1, status: 1, order: 1 });
 assessmentQuestionSchema.index({ question: 1 }, { unique: true });
 
+//Creating the Model for the AssessmentQuestion schema using mongoose.model() method. The model is named 'AssessmentQuestion' and is based on the assessmentQuestionSchema defined above. This model will be used to interact with the 'AssessmentQuestion' collection in the MongoDB database, allowing for CRUD operations and queries related to assessment questions.
 const AssessmentQuestion = mongoose.model(
     'AssessmentQuestion',
     assessmentQuestionSchema
 );
 
+//exporting the assesment Model Question for use in other parts of the application. This allows other modules to import and utilize the AssessmentQuestion model to perform database operations related to assessment questions.
 export default AssessmentQuestion;

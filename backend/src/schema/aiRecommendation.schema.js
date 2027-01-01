@@ -1,7 +1,9 @@
+ //This Used for Ai Recommendation Schema or Response
 import mongoose from 'mongoose';
 
 const aiRecommendationSchema = new mongoose.Schema(
     {
+         // Aqoonsiga ardayga loo sameynayo talo-bixinta AI-ga.
         student: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'User',
@@ -9,26 +11,32 @@ const aiRecommendationSchema = new mongoose.Schema(
             index: true,
         },
 
+// Aqoonsiga natiijada qiimaynta ardayga ee talo-bixinta lagu saleeyay.
         assessmentResult: {
             type: mongoose.Schema.Types.ObjectId,
             ref: 'AssessmentResult',
             default: null,
         },
 
+        // Liiska kulliyadaha AI-gu ku taliyay iyo faahfaahinta sababta uu u doortay.
         recommendedFaculties: [
             {
+                   // Aqoonsiga kulliyadda lagu taliyay.
                 faculty: {
                     type: mongoose.Schema.Types.ObjectId,
                     ref: 'Faculty',
                     required: true,
                 },
 
+                 // Boqolleyda muujinaysa heerka ay kulliyaddu ugu habboon tahay ardayga.
                 matchPercentage: {
                     type: Number,
                     min: 0,
                     max: 100,
                     default: null,
                 },
+
+                   // Sababta AI-gu u soo jeediyay kulliyaddan.
 
                 reason: {
                     type: String,
@@ -37,6 +45,8 @@ const aiRecommendationSchema = new mongoose.Schema(
                     maxlength: 2000,
                 },
 
+                 // Jaamacadaha bixiya kulliyaddan.
+                 //Is Related From Faculty Model to University Model
                 offeringFaculties: [
                     {
                         type: mongoose.Schema.Types.ObjectId,
@@ -96,6 +106,8 @@ const aiRecommendationSchema = new mongoose.Schema(
                 default: [],
             },
 
+            //Riasec Scores for the Student
+            //This is most important for the AI Recommendation System to understand the Student's Personality and Career Interests
             riasecScores: {
                 REALISTIC: { type: Number, default: 0 },
                 INVESTIGATIVE: { type: Number, default: 0 },
@@ -106,12 +118,14 @@ const aiRecommendationSchema = new mongoose.Schema(
             },
         },
 
+        // Magaca AI Model-ka loo isticmaalay soo saarista talo-bixinta.
         model: {
             type: String,
             trim: true,
             default: null,
         },
 
+          // Xaaladda talo-bixinta AI-ga.
         status: {
             type: String,
             enum: ['GENERATED', 'VIEWED', 'ACCEPTED', 'REJECTED'],
@@ -119,6 +133,7 @@ const aiRecommendationSchema = new mongoose.Schema(
         },
     },
     {
+        //This Little Code Used For Auto Generate Created At and Updated At Fields
         timestamps: true,
     }
 );
@@ -130,4 +145,10 @@ const AIRecommendation = mongoose.model(
     aiRecommendationSchema
 );
 
+//Globalazation of the Model to use in other files
+
+
 export default AIRecommendation;
+
+
+//Risec if you need to known Mor about Riasec Scores Come To Group To get decomention
