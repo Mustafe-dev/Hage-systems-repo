@@ -14,7 +14,7 @@ import adminAuthMiddleware from '../../middlewares/admin/admin_Auth.middleware.j
 
 const router = express.Router();
 
-// All routes require ADMIN authentication
+// All routes require ADMIN authentications
 
 router.use(adminAuthMiddleware);
 
