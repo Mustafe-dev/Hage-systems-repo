@@ -27,6 +27,7 @@ router.use(adminAuthMiddleware);
 router.get('/', getAllUsers);
 
 // 2. GET USER BY ID
+// get user by ID route from the admin user controller.
 router.get('/:userId', getUserById);
 
 // 3. UPDATE USER
