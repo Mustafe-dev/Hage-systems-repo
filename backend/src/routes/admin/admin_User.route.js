@@ -22,7 +22,8 @@ const router = Router();
 router.use(adminAuthMiddleware);
 
 
-// 1. GET ALL USERS
+// 1. GET ALL USERS.
+// get all user routes from the admin user controller.
 router.get('/', getAllUsers);
 
 // 2. GET USER BY ID
