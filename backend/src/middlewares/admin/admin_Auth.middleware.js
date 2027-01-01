@@ -55,6 +55,7 @@ const adminAuthMiddleware = async (req, res, next) => {
         }
 
         // 5. CHECK ACCOUNT STATUS
+        // the account status is checked to ensure that the admin account is active before allowing access to admin routes
         if (admin.status !== 'ACTIVE') {
             return res.status(403).json({
                 isSuccess: false,
