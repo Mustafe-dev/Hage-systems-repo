@@ -4,6 +4,8 @@ import mongoose from 'mongoose';
 // Waxa uu kaydiyaa jawaabaha, dhibcaha qaybaha kala duwan,
 // falanqaynta AI-ga iyo talooyinka waxbarasho ee ardayga.
 
+
+// Schema-kan wuxuu kaydiyaa caddaymaha (Evidence) lagu saleeyay dhibcaha qiimaynta.
 const scoreEvidenceSchema = new mongoose.Schema(
     {
         answerId: { type: String, required: true },
