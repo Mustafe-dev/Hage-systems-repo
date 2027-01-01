@@ -15,9 +15,11 @@ import adminAuthMiddleware from '../../middlewares/admin/admin_Auth.middleware.j
 
 const router = Router();
 
-// ==========================================
+
 // ADMIN DEPARTMENT MANAGEMENT ROUTES
-// ==========================================
+// 1. CREATE DEPARTMENT
+
+
 
 // PROTECT ALL ROUTES
 router.use(adminAuthMiddleware);
