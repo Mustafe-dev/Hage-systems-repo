@@ -227,4 +227,5 @@ const AssessmentResult = mongoose.model(
     assessmentResultSchema
 );
 
+// exporting model
 export default AssessmentResult;
