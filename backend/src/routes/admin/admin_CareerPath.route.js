@@ -18,9 +18,9 @@ const router = express.Router();
 // All routes require Admin authentication
 router.use(adminAuthMiddleware);
 
-// ==========================================
+
 // CAREER PATH MANAGEMENT ROUTES
-// ==========================================
+
 
 // 1. Create Career Path
 router.post('/', createCareerPath);
