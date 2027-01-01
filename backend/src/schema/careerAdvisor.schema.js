@@ -36,6 +36,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             default: null,
         },
 
+         // List of career advising areas in which the advisor specializes.
         specialization: {
             type: [String],
             required: [true, 'At least one specialization is required.'],
