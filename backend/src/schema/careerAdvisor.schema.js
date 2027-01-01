@@ -61,6 +61,7 @@ const careerAdvisorSchema = new mongoose.Schema(
             default: 0,
         },
 
+        //career bio or description of the career advisor's background, expertise, and approach to advising.
         bio: {
             type: String,
             trim: true,
