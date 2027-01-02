@@ -42,7 +42,7 @@ function Results({ assessment, onStartAnother, onGenerateRecommendations, onRean
     if (answer.question && typeof answer.question === 'object' && !questionsById.has(questionId)) {
       questionsById.set(questionId, answer.question)
     }
-  }
+  };
   const attemptQuestions = [...questionsById.values()]
   const isCurrentAssessment = assessment.assessmentVersion === 'CURRENT'
   const hasDetailedScores = Boolean(assessment.scoreDetails?.REALISTIC)
