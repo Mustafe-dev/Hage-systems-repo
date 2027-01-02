@@ -16,3 +16,4 @@ export const userAuthApi = {
   profile: ({ signal } = {}) => send({ url: `${BASE}/profile`, signal }),
   changePassword: (data) => send({ method: 'patch', url: `${BASE}/change-password`, data }),
 }
+//halkan wxxx ku jira auth
