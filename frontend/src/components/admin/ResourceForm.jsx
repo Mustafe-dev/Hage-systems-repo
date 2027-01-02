@@ -81,7 +81,8 @@ function bySection(fields) {
 export default function ResourceForm({ fields, record, transform, preview, submitLabel, loading, error, onSubmit, onCancel }) {
   const [values, setValues] = useState(() => toValues(fields, record))
   const [errors, setErrors] = useState({})
-  // While creating, the slug follows the name until the admin types their own.
+ // While creating, the slug follows the name until the admin edits it manually.
+
   const [slugEdited, setSlugEdited] = useState(Boolean(record))
   const formRef = useRef(null)
   const problems = Object.values(errors).filter(Boolean).length
