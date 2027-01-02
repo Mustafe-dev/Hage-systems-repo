@@ -42,7 +42,6 @@ export function statusActions(noun, { suspendReason = false, allowDelete = false
 }
 
 /** Parent records for a form dropdown: includes active items plus the current record. */
-
 export function parentOptions(options, current) {
   const list = options
     .filter((option) => option.status === 'ACTIVE')
