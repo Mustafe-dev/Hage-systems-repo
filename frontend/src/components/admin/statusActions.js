@@ -1,5 +1,6 @@
 /**
- * The activate, deactivate and suspend buttons of a catalog record.
+ *  * The activate, deactivate, and suspend action buttons for a catalog record.
+
  * `allowDelete` adds a delete action for selected catalog resources.
  * `suspendReason` is for resources whose suspend endpoint requires one.
  */
