@@ -59,7 +59,7 @@ function useCooldown(until) {
     ? Math.max(0, Math.ceil((until - (now || until - 60_000)) / 1000))
     : 0
 }
-
+//authentiction
 function OtpExpirationTimer({ seconds, duration = 120 }) {
   const progress = Math.max(0, Math.min(100, (seconds / duration) * 100))
   const minutes = Math.floor(seconds / 60).toString().padStart(2, '0')
