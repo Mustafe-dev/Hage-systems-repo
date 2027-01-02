@@ -53,7 +53,7 @@ function RecordLoader({ resource, id, children }) {
  * actions:  (item) => [{ action, label, title, message, destructive, reason, done }]
  * fields:   form definitions, see utils/resourceForm.js
  * details:  (record) => [[label, value]]
- * preview:  (values, record) => how the record in the form will look
+ * preview:  (values, record) => renders a live preview of the record in the form
  */
 export default function ResourceManager({
   resource,
