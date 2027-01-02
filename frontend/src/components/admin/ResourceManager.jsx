@@ -31,7 +31,7 @@ function Details({ rows }) {
   )
 }
 
-/** Loads the full record before showing it, since list rows can be partial. */
+/** Loads the complete record before displaying it, since list rows can be partial. */
 function RecordLoader({ resource, id, children }) {
   const dispatch = useDispatch()
   const { record: current, status: currentStatus, error: currentError } = useSelector((state) => resource.selectOne(state, id))
