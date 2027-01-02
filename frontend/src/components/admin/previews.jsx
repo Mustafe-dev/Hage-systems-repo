@@ -1,4 +1,5 @@
 /* How a record will look to students, drawn from what is in the form. */
+// ------------------------------------------------------------------------
 import { humanize, locationText } from '../../utils/format.js'
 import Cover from '../art/Cover.jsx'
 import Icon from '../common/Icon.jsx'
