@@ -51,9 +51,8 @@ function RecordLoader({ resource, id, children }) {
  *
  * columns:  [{ header, cell(item) }]
  * actions:  (item) => [{ action, label, title, message, destructive, reason, done }]
- * fields:   form field definitions (see utils/resourceForm.js)
-
- * details:  (record) => [[label, value]]
+ * fields:   form field definitions (see utils/resourceForm.js)s
+ * details:  (record) => list of [label, value] pairs for the view drawer
  * preview:  (values, record) => renders a live preview of the record in the form
  */
 export default function ResourceManager({
