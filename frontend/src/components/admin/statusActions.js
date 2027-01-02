@@ -2,7 +2,7 @@
  *  * The activate, deactivate, and suspend action buttons for a catalog record.
 
  * `allowDelete` adds a delete action for selected catalog resources.
- * `suspendReason` is for resources whose suspend endpoint requires one.
+ * `suspendReason` is used for resources whose suspend endpoint requires a reason.
  */
 export function statusActions(noun, { suspendReason = false, allowDelete = false } = {}) {
   return (item) => {
