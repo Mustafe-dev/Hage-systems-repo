@@ -113,7 +113,8 @@ export default function ResourceManager({
       close()
       load()
     } catch {
-      // The dialog shows the error from the resource slice.
+      // Error from the resource slice is displayed inside the dialog.
+
     }
   }
 
